@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1000" viewBox="0 0 1700 1000">
+  <defs>
+    <marker id="arrow" markerWidth="16" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 16 6 L 0 12 z" fill="#333333"/>
+    </marker>
+    <style>
+      .state { fill: #ffffff; stroke: #333333; stroke-width: 4; }
+      .arrow { fill: none; stroke: #333333; stroke-width: 4; stroke-linecap: round; marker-end: url(#arrow); }
+      .state-text { font-family: Arial, Helvetica, sans-serif; font-size: 42px; font-weight: 700; fill: #111111; text-anchor: middle; dominant-baseline: middle; }
+      .event { font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; fill: #e21b1b; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="1700" height="1000" fill="#ffffff"/>
+
+  <path class="arrow" d="M 355 150 C 445 138, 520 138, 565 150"/>
+  <path class="arrow" d="M 220 214 C 225 290, 250 335, 285 372"/>
+  <path class="arrow" d="M 455 410 C 545 360, 600 250, 645 205"/>
+  <path class="arrow" d="M 710 214 C 710 285, 710 345, 710 379"/>
+  <path class="arrow" d="M 850 160 C 920 175, 955 225, 972 256"/>
+  <path class="arrow" d="M 835 430 C 900 405, 920 375, 932 355"/>
+  <path class="arrow" d="M 1195 370 C 1260 430, 1310 490, 1328 504"/>
+  <path class="arrow" d="M 1210 585 C 1010 640, 870 355, 770 207"/>
+  <path class="arrow" d="M 1370 651 C 1374 705, 1374 735, 1371 750"/>
+
+  <ellipse class="state" cx="210" cy="150" rx="145" ry="64"/>
+  <text class="state-text" x="210" y="150">Initialize</text>
+
+  <ellipse class="state" cx="310" cy="445" rx="155" ry="74"/>
+  <text class="state-text" x="310" y="425">
+    <tspan x="310" dy="0">Gain</tspan>
+    <tspan x="310" dy="52">Altitude</tspan>
+  </text>
+
+  <ellipse class="state" cx="710" cy="150" rx="145" ry="64"/>
+  <text class="state-text" x="710" y="150">Cruising</text>
+
+  <ellipse class="state" cx="710" cy="445" rx="125" ry="66"/>
+  <text class="state-text" x="710" y="425">
+    <tspan x="710" dy="0">Say</tspan>
+    <tspan x="710" dy="52">Hi</tspan>
+  </text>
+
+  <ellipse class="state" cx="1080" cy="315" rx="170" ry="76"/>
+  <text class="state-text" x="1080" y="295">
+    <tspan x="1080" dy="0">Final</tspan>
+    <tspan x="1080" dy="52">Approach</tspan>
+  </text>
+
+  <ellipse class="state" cx="1370" cy="575" rx="160" ry="76"/>
+  <text class="state-text" x="1370" y="555">
+    <tspan x="1370" dy="0">ML Over</tspan>
+    <tspan x="1370" dy="52">LZ</tspan>
+  </text>
+
+  <ellipse class="state" cx="1370" cy="820" rx="150" ry="70"/>
+  <text class="state-text" x="1370" y="800">
+    <tspan x="1370" dy="0">ML</tspan>
+    <tspan x="1370" dy="52">Landed</tspan>
+  </text>
+
+  <text class="event" x="465" y="105">Beginning Approach</text>
+  <text class="event" x="150" y="300">Needs Altitude</text>
+  <text class="event" x="540" y="315">Safe Altitude</text>
+  <text class="event" x="775" y="300">Say Hi</text>
+  <text class="event" x="940" y="145">Final Approach</text>
+  <text class="event" x="940" y="455">Final Approach</text>
+  <text class="event" x="1295" y="435">Over LZ</text>
+  <text class="event" x="1040" y="625">Left LZ</text>
+  <text class="event" x="1470" y="720">Landed</text>
+</svg>
